@@ -66,7 +66,7 @@ SharedPreferences is used to save and retrieve the latest trip information local
 
 1. Clone the repository:
 
-   git clone https://github.com/Magesh67/Trevel-Expense-Calculator.git
+   git clone https://github.com/Magesh67/Travel-Expense-Calculator.git
    
 3. Open the project folder:
 
