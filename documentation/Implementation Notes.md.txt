@@ -1,0 +1,40 @@
+Travel-Expense-Calculator
+
+Project Overview
+  The Travel Expense Calculator is a mobile application developed Using Flutter and Dart.
+
+Objective
+  The Travel Expense Calculator calculate mileage and trip expenses and stored the trip information using local storage.
+
+Technology
+ Flutter
+ Dart
+
+Storage
+ SharedPreferences
+
+Main Features
+ Input trip details 
+ Calculation 
+ Result and Saved trip data.
+
+Calculation Logic
+ Mileage and Expense formula:
+    
+   Mileage=Distance(km)/Fuel Consumed(L)
+
+   Fuel Expense= Fuel Consumed*Fuel Price
+   
+   Total Expense=Fuel Expense + Other Expenses
+
+Validation
+ Empty input validation 
+ Negative value validation  
+ Distance and Fuel Consumed must be greater than zero
+
+Testing 
+ Functional testing
+ Input Validation testing
+ Calculation testing
+ Reset and cancellation testing
+ local storage and app restart testing
